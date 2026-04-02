@@ -50,7 +50,6 @@ function aniadirPerfume() {
   const datoPerfume = JSON.parse(localStorage.getItem("perfumes"))
   datoPerfume.push(nuevoPerfume)
   localStorage.setItem("perfumes", JSON.stringify(datoPerfume))
-  alert("Se ha creado con éxito");
 
   nombre.value = "";
   marca.value = "";
@@ -89,7 +88,6 @@ function eliminarPerfume() {
   const datoPerfume = JSON.parse(localStorage.getItem("perfumes"));
   let indice = document.getElementById('indice');
 
-  alert("Se ha eliminado el Perfume: ", datoPerfume[indice.value])
   datoPerfume.splice(indice.value, 1)
   localStorage.setItem("perfumes", JSON.stringify(datoPerfume))
 }

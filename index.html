@@ -8,12 +8,13 @@
 </head>
 <body>
   <div class="container">
-    <h1>¡Mi coleccion de Perfumes!</h1>
-    <div class="btn-container">
+    <h1 class="text-center py-5">¡Mi coleccion de Perfumes!</h1>
+    <div class="btn-container d-flex justify-content-between"">
       <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalAniadir" data-bs-whatever="@mdo">Añadir perfume</button>
       <button type="button" class="btn btn-primary" id="actualizar">Actualizar lista</button>
       <button type="button" id="btnEliminar" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalEliminar" data-bs-whatever="@mdo">Eliminar perfume</button>
-      <div class="modal fade" id="modalAniadir" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    </div>
+    <div class="modal fade" id="modalAniadir" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
         <div class="modal-dialog">
           <div class="modal-content">
             <div class="modal-header">
@@ -46,8 +47,8 @@
             </div>
           </div>
         </div>
-      </div>
-      <div class="modal fade" id="modalEliminar" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    </div>
+    <div class="modal fade" id="modalEliminar" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
         <div class="modal-dialog">
           <div class="modal-content">
             <div class="modal-header">
@@ -76,9 +77,8 @@
             </div>
           </div>
         </div>
-      </div>
     </div>
-    <table class="table table-hover" id="mainTable">
+    <table class="table table-hover mt-4" id="mainTable">
       <thead>
         <tr>
           <th scope="col">Nombre</th>
